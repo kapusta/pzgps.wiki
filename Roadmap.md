@@ -1,6 +1,7 @@
-# pzgps
+# Roadmap
 
-## Roadmap
+Repo
+* This repo is probably a candidate for managing the FE packages with [Lerna](https://github.com/lerna/lerna)
 
 Front End
 * Make the ReactJS UI fully functional
