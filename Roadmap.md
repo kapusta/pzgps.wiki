@@ -4,10 +4,14 @@
 ### Front End
 * Make the ReactJS UI fully functional
  - view switching on button clicks
- - [react websocket](https://www.npmjs.com/package/react-websocket)
  - Will need [a router](https://github.com/reactjs/react-router-tutorial) eventually
 * Make a Vue.js FE
 * Make an AngularJS 2 FE
+
+### WebSocket
+* [react websocket](https://www.npmjs.com/package/react-websocket) or [socket.io client](https://www.npmjs.com/package/socket.io-client)
+* [socket.io client docs](http://socket.io/docs/client-api/)
+* [Implementing Socket.io with ReactJS ES6](http://stackoverflow.com/a/34504746)
 
 ### Back End
 * Add support for pushing locations to persistent storage on command from the UI
