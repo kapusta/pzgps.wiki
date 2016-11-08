@@ -7,3 +7,7 @@ Pages that helped me as I learned...
 * [The old React Tutorial](https://github.com/facebook/react/blob/v15.3.2/docs/docs/tutorial.md)
 * [Index as a key is an anti-pattern](https://medium.com/@robinpokorny/index-as-a-key-is-an-anti-pattern-e0349aece318#.nzr2k6sgg) (see also [Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol))
 * [the right way to bind custom methods in ES6 Class React Component](https://coderwall.com/p/hdklna/the-right-way-to-bind-custom-methods-in-es6-class-react-component)
+
+### React Router
+* [tutorial](https://github.com/reactjs/react-router-tutorial/tree/master/lessons/02-rendering-a-route)
+* [HTML5 mode](http://stackoverflow.com/a/25087150)
