@@ -13,3 +13,4 @@ Pages that helped me as I learned...
 * [HTML5 mode](http://stackoverflow.com/a/25087150)
 * [npm site](https://www.npmjs.com/package/react-router)
 * [v3 Histories docs](https://github.com/ReactTraining/react-router/blob/v3.0.0/docs/guides/Histories.md)
+* [v4 docs](https://react-router.now.sh/BrowserRouter)
