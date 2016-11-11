@@ -14,3 +14,12 @@ Pages that helped me as I learned...
 * [npm site](https://www.npmjs.com/package/react-router)
 * [v3 Histories docs](https://github.com/ReactTraining/react-router/blob/v3.0.0/docs/guides/Histories.md)
 * [v4 docs](https://react-router.now.sh/BrowserRouter)
+
+### Fat Arrow Syntax in ES6 Classes
+
+- https://github.com/babel/babel/issues/619
+- https://github.com/tc39/proposal-class-public-fields
+- https://babeljs.io/docs/plugins/transform-class-properties/
+- https://babeljs.io/docs/plugins/preset-stage-1/
+- https://facebook.github.io/react/blog/2015/01/27/react-v0.13.0-beta-1.html
+
