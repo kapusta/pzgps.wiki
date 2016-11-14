@@ -17,7 +17,7 @@
 ### Back End
 * Add support for pushing locations to persistent storage on command from the UI
  - POST the JSON to a Lambda that annotates it (timestamp) and push into Dynamo(?)
-* Figure out a command schema/protocal for communication with the FE
+* Figure out a command schema/protocol for communication with the FEs
 
 ### Hardware
 * Add a real physical button to push current location to persistent storage
