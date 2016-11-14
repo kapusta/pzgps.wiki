@@ -23,3 +23,7 @@ Pages that helped me as I learned...
 - https://babeljs.io/docs/plugins/preset-stage-1/
 - https://facebook.github.io/react/blog/2015/01/27/react-v0.13.0-beta-1.html
 
+### Vue.js
+* [Intro](http://vuejs.org/v2/guide/)
+* [4 things Vue got right](https://medium.com/js-dojo/4-things-vue-js-got-right-10820cc84004#.whrmzti4g)
+* [Retiring vue-resource](https://medium.com/the-vue-point/retiring-vue-resource-871a82880af4#.8e97xdf54)
