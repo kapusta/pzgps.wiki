@@ -11,6 +11,7 @@ Pages that helped me as I learned...
 
 ### React Router
 * [tutorial](https://github.com/reactjs/react-router-tutorial/tree/master/lessons/02-rendering-a-route)
+* [Route Configuration](https://github.com/ReactTraining/react-router/blob/master/docs/guides/RouteConfiguration.md)
 * [HTML5 mode](http://stackoverflow.com/a/25087150)
 * [npm site](https://www.npmjs.com/package/react-router)
 * [v3 Histories docs](https://github.com/ReactTraining/react-router/blob/v3.0.0/docs/guides/Histories.md)
